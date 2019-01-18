@@ -5,6 +5,7 @@
    * go to **5 Interfacing Options** and choose **yes**
 
 
-Flow meter - 
+[Flow meter](https://www.robotshop.com/en/seeedstudio-water-flow-sensor-1-4.html) - SeeedStudio Water Flow Sensor (1/4")
+* pulse train 
 
 Pump - 
