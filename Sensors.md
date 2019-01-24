@@ -11,6 +11,10 @@
          * y=6008.8x+0.005 where x=constant, y=L/min x=constant
              * constant = 0.0001323
      *~34 sec to pump 500mL
+     *current draw with pi: .58A
 
 
 Pump - 
+*12V, 500L/H = ~8.33L/min = ~0.14L/sec
+*with no filter: 
+    * current draw: .68A
