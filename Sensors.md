@@ -4,8 +4,13 @@
    * `sudo raspi-config`
    * go to **5 Interfacing Options** and choose **yes**
 
-
 [Flow meter](https://www.robotshop.com/en/seeedstudio-water-flow-sensor-1-4.html) - SeeedStudio Water Flow Sensor (1/4")
 * pulse train 
+* with no filter: 
+     * After testing, equation for constant(pulses to liters logic): 
+         * y=6008.8x+0.005 where x=constant, y=L/min x=constant
+             * constant = 0.0001323
+     *~34 sec to pump 500mL
+
 
 Pump - 
