@@ -15,6 +15,6 @@
 
 
 Pump - 
-*12V, 500L/H = ~8.33L/min = ~0.14L/sec
-*with no filter: 
+* 12V, 500L/H = ~8.33L/min = ~0.14L/sec 
+* with no filter: 
     * current draw: .68A
