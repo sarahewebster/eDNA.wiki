@@ -12,10 +12,10 @@
              * constant = 0.0001323
      *~34 sec to pump 500mL
      *current draw with pi: .58A
-*wiring to pi: 
+* wiring to pi: 
      * red (power) --> pin2 ot pin4 
      * black (ground) --> pin6
-     *yellow (sensor) --> pin11(GPIO17) 10kohm resistor to power
+     * yellow (sensor) --> pin11(GPIO17) 10kohm resistor to power
 
 Pump - 
 * 12V, 500L/H = ~8.33L/min = ~0.14L/sec 
