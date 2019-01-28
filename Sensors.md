@@ -5,6 +5,7 @@
    * go to **5 Interfacing Options** and choose **yes**
 
 [Flow meter](https://www.robotshop.com/en/seeedstudio-water-flow-sensor-1-4.html) - SeeedStudio Water Flow Sensor (1/4")
+- mislabled - actual product - http://microcontrollershop.com/product_info.php?products_id=6803
 * pulse train 
 * with no filter: 
      * After testing, equation for constant(pulses to liters logic): 
