@@ -6,3 +6,4 @@
 * How many filters per module are desired?
 * Discuss our issues scheduling a rosette for testing.
 * Describe our solution for preventing contamination.
+* Present current budget projections.
