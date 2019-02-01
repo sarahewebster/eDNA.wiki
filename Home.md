@@ -1,5 +1,11 @@
 Welcome to the eDNA wiki!
 
+* Start/end dates: 1 July 2018 - 30 Sept 2019  
+* Depth: 100m 
+* number of samples: 3 
+* Buffered: Up to 2L
+* Triggered: Depth
+* Power: Battery Powered
 
-
-[Sensors page](https://github.com/sarahewebster/eDNA/wiki/Sensors)
+**PAGES**
+* [Sensors page](https://github.com/sarahewebster/eDNA/wiki/Sensors)
