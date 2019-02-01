@@ -1,6 +1,6 @@
 Welcome to the eDNA wiki!
 
-* Start/end dates: 1 July 2018 - 30 Sept 2019  
+Start/end dates: 1 July 2018 - 30 Sept 2019  
 * Depth: 100m 
 * number of samples: 3 
 * Buffered: Up to 2L
