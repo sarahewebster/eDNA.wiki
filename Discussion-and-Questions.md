@@ -1,4 +1,4 @@
-**Topics to discuss and questions for NOAA for 2/6 meeting **
+**Topics to discuss and questions for NOAA for 2/6 meeting**
 * Discuss buffer options (hyper-saline, ethenol, RNALater)
     * Have they used RNALater as a buffer?
     * Discuss our concerns over designing for currently used lysing buffer.
@@ -10,5 +10,5 @@
 * What does the bench-top test look like, and what are we trying to achieve?
 * set up next meeting. Going over to NOAA and dropping off the bench top test?
 
-** Discuss Internally **
+**Discuss Internally**
 * Present current budget projections.
