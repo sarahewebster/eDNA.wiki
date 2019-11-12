@@ -22,3 +22,71 @@ Pump -
 * 12V, 500L/H = ~8.33L/min = ~0.14L/sec 
 * with no filter: 
     * current draw: .68A
+
+[Clock] (https://www.adafruit.com/product/255?gclid=EAIaIQobChMI_6iz35zl5QIV2SCtBh0m0w9lEAQYASABEgLA2vD_BwE) - Adafruit ChronoDot Ultra-precise Real Time Clock v2.1
+**How to set up**
+* Enable i2c on raspi-config
+* see if this file exists:
+   * > sudo i2cdetect -y 1
+   * 0xUU - h/w clock and it's recognized as such.  
+   * 0x68 - clock as a device but not yet recognized as a clock.
+ 
+* Discipline the system clock on a regular basis with cron.
+   * > sudo crontab -e
+
+   * Add this line to the cron table:
+   * (* * * * * sudo hwclock --hctosys)
+
+* Remove the "fake hardware clock". 
+   * > sudo apt-get remove fake-hwclock
+   * > sudo rm /etc/cron.hourly/fake-hwclock
+   * > sudo update-rc.d -f fake-hwclock remove
+   * > sudo rm /etc/init.d/fake-hwclock
+   * > sudo dpkg --purge fake-hwclock
+
+* Edit /lib/udev/hwclock-set and comment out these lines:
+
+if [ -e /run/systemd/system ] ; then
+    exit 0
+fi
+
+* Edit /etc/init.d/hwclock.sh and add the following AFTER "unset TZ" and BEFORE "hwclocksh()"
+--
+init_rtc_device()
+{
+  [ -e /dev/rtc0 ] && return 0;
+
+  #load i2c and RTC kernel modules
+  modprobe i2c-dev
+  modprobe rtc-ds1307
+
+  #iterate over every i2c bus as we're supporting Raspberry Pi rev. 1 and 2
+  #(different I2C busses on GPIO header!)
+  for bus in $(ls -d /sys/bus/i2c/devices/i2c-*);
+  do
+    echo ds3231 0x68 >> $bus/new_device;
+    if [ -e /dev/HCTOSYS_DEVICE ];
+    then
+      log_action_msg "RTC found on bus `cat $bus/name`";
+      break; # RTC found, bail out of the loop
+    else
+      echo 0x68 >> $bus/delete_device
+    fi
+  done
+}
+--
+* Then add this line:
+    init_rtc_device
+* Just before this one;
+
+    if [ -d /run/udev ] || [ -d /dev/.udev ]; then
+
+* Comment out the lines right after the one you just added:
+
+if [ -d /run/udev ] || [ -d /dev/.udev ]; then
+   return 0
+fi
+
+* Enable the hwclock.sh script:
+
+   * > sudo update-rc.d hwclock.sh enable
