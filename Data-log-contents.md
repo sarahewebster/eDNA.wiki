@@ -4,3 +4,6 @@ elapsedTime,lPerMin,totalLiters,999 #flow sensor data when triggered
 
 **eDNAEvent-YYYMMDDHHmmSS.log**
 [INFO] [elapsedTime] - log message 
+
+**powerData-YYYMMDDHHmmSS.txt**
+elapsedTIme,voltage,current,power,shuntVoltage
