@@ -125,3 +125,42 @@ init_rtc_device()
 ## At Boot Config 
 * Boot files located in: /etc/init.d
 * Edit boot file configuration: /etc/systemd/system/xxxxxx.service
+      * example of file configuration:
+
+      [Install]
+
+      WantedBy=multi-user.target
+
+      [Unit]
+
+      Documentation=man:systemd-sysv-generator(8)
+
+      SourcePath=/etc/init.d/powerAtBoot
+
+      Description=LSB: Record Rpi power 
+
+      After=network.target
+
+      [Service]
+
+      Type=simple or forking 
+
+      Restart=always 
+
+      TimeoutSec=infinity 
+
+      IgnoreSIGPIPE=no 
+
+      KillMode=process
+
+      GuessMainPID=no
+
+      RemainAfterExit=no
+
+      SuccessExitStatus=5 6 
+
+      ExecStart=/etc/init.d/powerAtBoot start 
+
+      ExecStop=/etc/init.d/powerAtBoot stop 
+* Run at boot: 
+     
