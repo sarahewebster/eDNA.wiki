@@ -1,3 +1,8 @@
+* How software interacts hardware
+* Add GPIO lines to motors and valves 
+* Add test code to the repository 
+* Run tests before changing the highest level on repo
+
 ## Sensors
 ### Pressure sensor
 * (https://www.bluerobotics.com/store/electronics/bar30-sensor-r1/) - BAR30 Ultra High Resolution 300m Depth/Pressure sensor
