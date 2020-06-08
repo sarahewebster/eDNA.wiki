@@ -1,9 +1,13 @@
 **eDNAData-YYYMMDDHHmmSS.txt**
-* elapsedTime,currentDepth,pressureSensorpsi,pressureSensorTemp #pressureSensor data when flow isn't recording
-* elapsedTime,lPerMin,totalLiters,999 #flow sensor data when triggered
+* yyyymmddhhmmss,elapsedTime,currentDepth,depthArray #pressureSensor data when flow isn't recording
+* yyyymmddhhmmss,elapsedTime,lPerMin,totalLiters #flow sensor data when triggered
 
 **eDNAEvent-YYYMMDDHHmmSS.log**
-* [INFO] [elapsedTime] - log message 
+* [INFO] [yyyymmddhhmmss] - log message 
+* [ERROR] [yyyymmddhhmmss] - log message
 
-**powerData-YYYMMDDHHmmSS.txt**
-* elapsedTIme,voltage,current,power,shuntVoltage
+**powerData-YYYMMDDHHmmSS.txt #from INA219**
+* yyyymmddhhmmss,elapsedTime,voltage,current,power,shuntVoltage,temp
+
+**batteryData-YYYMMDDHHmmSS.txt #from battery**
+* yyyymmddhhmmss,elapsedTime,voltage,current
