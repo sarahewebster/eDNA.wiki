@@ -18,8 +18,7 @@ https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialtie
       * go to **5 Interfacing Options** then choose I2C and then SPI and choose **yes** on each 
 
 ### Flow meter
-* (https://www.robotshop.com/en/seeedstudio-water-flow-sensor-1-4.html) - SeeedStudio Water Flow Sensor (1/4")
-- mislabled - actual product - http://microcontrollershop.com/product_info.php?products_id=6803
+* https://www.digikey.com/product-detail/en/seeed-technology-co-ltd/314150001/1597-1615-ND/5488169 - SeeedStudio Hall Effect Water Flow Sensor G1/8"
 * pulse train 
 * with no filter: 
      * After testing, equation for constant(pulses to liters logic): 
@@ -33,6 +32,10 @@ https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialtie
      * yellow (sensor) --> pin11(GPIO17) 10kohm resistor to power
 
 ### Pump
+* Motor control: * https://www.maxongroup.com/medias/sys_master/root/8834313125918/380200-Operating-Instruction-En.pdf
+  * wiring on page 20
+* Motor: https://www.maxongroup.us/maxon/view/service_search?query=403639
+
 * 12V, 500L/H = ~8.33L/min = ~0.14L/sec 
 * with no filter: 
     * current draw: .68A
@@ -133,45 +136,3 @@ init_rtc_device()
       sudo update-rc.d hwclock.sh enable
 
 -----------
-## At Boot Config 
-* Boot files located in: /etc/init.d
-* Edit boot file configuration: /etc/systemd/system/xxxxxx.service
-      * example of file configuration:
-
-      [Install]
-
-      WantedBy=multi-user.target
-
-      [Unit]
-
-      Documentation=man:systemd-sysv-generator(8)
-
-      SourcePath=/etc/init.d/powerAtBoot
-
-      Description=LSB: Record Rpi power 
-
-      After=network.target
-
-      [Service]
-
-      Type=simple or forking 
-
-      Restart=always 
-
-      TimeoutSec=infinity 
-
-      IgnoreSIGPIPE=no 
-
-      KillMode=process
-
-      GuessMainPID=no
-
-      RemainAfterExit=no
-
-      SuccessExitStatus=5 6 
-
-      ExecStart=/etc/init.d/powerAtBoot start 
-
-      ExecStop=/etc/init.d/powerAtBoot stop 
-* Run at boot: 
-     
