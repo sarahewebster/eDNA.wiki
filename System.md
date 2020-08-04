@@ -4,12 +4,18 @@
 * Run tests before changing the highest level on repo
 
 ## Sensors
-### Pressure sensor
-* (https://www.bluerobotics.com/store/electronics/bar30-sensor-r1/) - BAR30 Ultra High Resolution 300m Depth/Pressure sensor
-* [MS5837 Arduino Library](https://github.com/bluerobotics/ms5837-python)
-* Enable i2c:
-   * `sudo raspi-config`
-   * go to **5 Interfacing Options** and choose **yes**
+### Depth pressure sensor
+https://www.digikey.com/products/en?keywords=mlh03kpsb01a
+
+### Differential pressure sensor 
+https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/D5154-000005-015PD/223-1513-ND/5277303
+
+* Analog to Digital Converter is needed to talk to both pressure sensors from pi
+   * I2C ADC 12-bit, 4 channel: https://www.adafruit.com/product/1083?&main_page=product_info&cPath=166&products_id=1083 ----> have not gotten this one to work so far 
+   * SPI ADC 10-bit, 8 channel: https://www.adafruit.com/product/856 ----> have gotten this one to work so far 
+      * Enable i2c and SPI:
+      * `sudo raspi-config`
+      * go to **5 Interfacing Options** then choose I2C and then SPI and choose **yes** on each 
 
 ### Flow meter
 * (https://www.robotshop.com/en/seeedstudio-water-flow-sensor-1-4.html) - SeeedStudio Water Flow Sensor (1/4")
