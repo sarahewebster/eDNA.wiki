@@ -21,11 +21,9 @@ https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialtie
 * https://www.digikey.com/product-detail/en/seeed-technology-co-ltd/314150001/1597-1615-ND/5488169 - SeeedStudio Hall Effect Water Flow Sensor G1/8"
 * pulse train 
 * with no filter: 
-     * After testing, equation for constant(pulses to liters logic): 
-         * y=6008.8x+0.005 where x=constant, y=L/min x=constant
-             * constant = 0.0001323
-     *~34 sec to pump 500mL
-     *current draw with pi: .58A
+     * OLD FLOW: After testing, equation for constant(pulses to liters logic): 
+         * y=6008.8x+0.005 where x=constant, y=L/min
+             * constant = 0.0001323 ~34 sec to pump 500mL current draw with pi: .58A
 * wiring to pi: 
      * red (power) --> pin2 ot pin4 
      * black (ground) --> pin6
