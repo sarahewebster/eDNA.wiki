@@ -1,9 +1,18 @@
-* How software interacts hardware
-* Add GPIO lines to motors and valves 
-* Add test code to the repository 
-* Run tests before changing the highest level on repo
+## I2C Addresses and GPIO’s
+* I2C addresses: 
+   * ACD – 0x49
+   * Battery – 0x48
+* GPIO Pins: 
+   * Water motor – 21 
+   * Ethanol motor – 26 
+   * LED – 16 
+   * Flow sensor – 20 
+   * Valve1 – 6 
+   * Valve2 – 5 
+   * Valve3 – 16 
+   * Valve4(ethanol) – 12 
 
-## Sensors
+## Sensors Overview 
 ### Depth pressure sensor
 https://www.digikey.com/products/en?keywords=mlh03kpsb01a
 
@@ -11,9 +20,15 @@ https://www.digikey.com/products/en?keywords=mlh03kpsb01a
 https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/D5154-000005-015PD/223-1513-ND/5277303
 
 * Analog to Digital Converter is needed to talk to both pressure sensors from pi
-   * I2C ADC 12-bit, 4 channel: https://www.adafruit.com/product/1083?&main_page=product_info&cPath=166&products_id=1083 ----> have not gotten this one to work so far 
-   * SPI ADC 10-bit, 8 channel: https://www.adafruit.com/product/856 ----> have gotten this one to work so far 
-      * Enable i2c and SPI:
+   * I2C ADC 16-bit, 4 channel: https://www.adafruit.com/product/1085 (CURRENTLY BEING USED)
+      * Example code: https://www.rototron.info/raspberry-pi-analog-water-sensor-tutorial/ 
+      * Addr 0x49 by connecting Vin to Addr
+      * See wiring diagram in attachment in code 
+
+   * I2C ADC 12-bit, 4 channel: https://www.adafruit.com/product/1083?&main_page=product_info&cPath=166&products_id=1083
+   * SPI ADC 12-bit, 8 channel: https://ww1.microchip.com/downloads/en/DeviceDoc/21298e.pdf 
+
+      * Enable i2c and SPI:  
       * `sudo raspi-config`
       * go to **5 Interfacing Options** then choose I2C and then SPI and choose **yes** on each 
 
@@ -21,22 +36,26 @@ https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialtie
 * https://www.digikey.com/product-detail/en/seeed-technology-co-ltd/314150001/1597-1615-ND/5488169 - SeeedStudio Hall Effect Water Flow Sensor G1/8"
 * pulse train 
 * with no filter: 
+     * After testing, equation for constant (pulses to liters logic): 
+        * constant = 0.007075 
+        * ~ 62 sec to pump 500mL 
+        * current draw: .8-.9A
+
      * OLD FLOW: After testing, equation for constant(pulses to liters logic): 
          * y=6008.8x+0.005 where x=constant, y=L/min
              * constant = 0.0001323 ~34 sec to pump 500mL current draw with pi: .58A
-* wiring to pi: 
-     * red (power) --> pin2 ot pin4 
-     * black (ground) --> pin6
-     * yellow (sensor) --> pin11(GPIO17) 10kohm resistor to power
+     * see wiring diagram in attachments 
 
 ### Pump
-* Motor control: * https://www.maxongroup.com/medias/sys_master/root/8834313125918/380200-Operating-Instruction-En.pdf
+* Motor control: https://www.maxongroup.com/medias/sys_master/root/8834313125918/380200-Operating-Instruction-En.pdf
   * wiring on page 20
 * Motor: https://www.maxongroup.us/maxon/view/service_search?query=403639
-
-* 12V, 500L/H = ~8.33L/min = ~0.14L/sec 
-* with no filter: 
-    * current draw: .68A
+   * with no filter: 
+      * current draw: .8-.9A
+      * 10V ~ 130RPM
+      * 18V ~ 330RPM
+      * 24V ~ 500RPM
+         * see excel sheet for more in depth testing results 
 
 ### Clock
 * (https://www.adafruit.com/product/255?gclid=EAIaIQobChMI_6iz35zl5QIV2SCtBh0m0w9lEAQYASABEgLA2vD_BwE) - Adafruit ChronoDot Ultra-precise Real Time Clock v2.1
