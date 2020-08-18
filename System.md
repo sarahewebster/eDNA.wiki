@@ -1,3 +1,11 @@
+## System overview 
+* Prime 
+
+* Sample
+   * Process: 
+
+* See LED chart in attachments 
+
 ## I2C Addresses and GPIO’s
 * I2C addresses: 
    * ACD – 0x49
