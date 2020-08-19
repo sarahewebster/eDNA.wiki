@@ -9,7 +9,7 @@
 ## I2C Addresses and GPIO’s
 * I2C addresses: 
    * ACD – 0x49
-   * Battery – 0x48
+   * Battery – 0x0b
 * GPIO Pins: 
    * Water motor – 21 
    * Ethanol motor – 26 
