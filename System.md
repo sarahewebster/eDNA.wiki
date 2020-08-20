@@ -195,3 +195,12 @@ init_rtc_device()
       sudo update-rc.d hwclock.sh enable
 
 -----------
+## Phase 2 wants/needs
+* Standalone ethanol filling 
+* Battery charging system
+* GUI interface
+* Valve manifold 
+* Multiple LED colors
+* Current monitoring 
+* Shipping case
+* Shrink system
