@@ -3,6 +3,7 @@
 * test entire system from priming to sampling end to end with filters
 * test with 12V motor
 * test both pressure sensors more 
+* wire valves with H-bridge driver board 
  
 ## System overview 
 ![System overview](https://i.postimg.cc/XYkrnLYj/edna-Overview.png)
