@@ -1,6 +1,6 @@
 ## To do
 * wiring entire system 
-* test entire system from priming to sampling end to end 
+* test entire system from priming to sampling end to end with filters
 * test with 12V moto
 * test both pressure sensors more 
  
