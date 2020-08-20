@@ -5,13 +5,15 @@
 * test both pressure sensors more 
  
 ## System overview 
+![System overview](https://i.postimg.cc/XYkrnLYj/edna-Overview.png)
+
 * Prime 
    * run:
-      primeValve #valve(1,2,3)
-      primeAll
-      checkValve #valve(1,2,3,or 4)
-      checkMotor #motorType(water or ethanol)
-      systemCheck (check all valves and motors at once) 
+      * primeValve #valve(1,2,3)
+      * primeAll
+      * checkValve #valve(1,2,3,or 4)
+      * checkMotor #motorType(water or ethanol)
+      * systemCheck (check all valves and motors at once) 
    * process:
       1) flip valve open (make sure all other valves are closed) 
       2) turn motor on 
@@ -19,7 +21,7 @@
 
 * Sample
    * run: 
-      runedna
+      * runedna
    * process: 
       1) start checking depth 
       2) depth reached, flip valve 1 open 
@@ -31,7 +33,7 @@
       8) monitor flow, once flow is reached or max time is surpassed, turn motor off
       9) repeat 1-8 for next depth 
 
-* See LED chart in attachments 
+![Led chart](https://i.postimg.cc/cHQjzvcb/led.png) 
 
 ## I2C Addresses and GPIO’s
 * I2C addresses: 
@@ -57,7 +59,7 @@ https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialtie
 * Analog to Digital Converter is needed to talk to both pressure sensors from pi
    * I2C ADC 16-bit, 4 channel: https://www.adafruit.com/product/1085 (CURRENTLY BEING USED)
       * Example code: https://www.rototron.info/raspberry-pi-analog-water-sensor-tutorial/ 
-      * See wiring diagram in attachment in code 
+![Wire pressure](https://i.postimg.cc/cHQjzvcb/led.png)
 
    * I2C ADC 12-bit, 4 channel: https://www.adafruit.com/product/1083?&main_page=product_info&cPath=166&products_id=1083
    * SPI ADC 12-bit, 8 channel: https://ww1.microchip.com/downloads/en/DeviceDoc/21298e.pdf 
@@ -78,11 +80,14 @@ https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialtie
      * OLD FLOW: After testing, equation for constant(pulses to liters logic): 
          * y=6008.8x+0.005 where x=constant, y=L/min
              * constant = 0.0001323 ~34 sec to pump 500mL current draw with pi: .58A
-     * see wiring diagram in attachments 
+![Wire Flow](https://i.postimg.cc/5y4PknyX/wireFlow.png)
 
 ### Pump
 * Motor control: https://www.maxongroup.com/medias/sys_master/root/8834313125918/380200-Operating-Instruction-En.pdf
   * wiring on page 20
+![Wire pump](https://i.postimg.cc/5y4PknyX/wireFlow.png)
+![Wire pump info](https://i.postimg.cc/T3ztXRhM/diode-Fuse.png)
+
 * Motor: https://www.maxongroup.us/maxon/view/service_search?query=403639
    * with no filter: 
       * current draw: .8-.9A
