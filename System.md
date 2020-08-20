@@ -59,7 +59,8 @@ https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialtie
 * Analog to Digital Converter is needed to talk to both pressure sensors from pi
    * I2C ADC 16-bit, 4 channel: https://www.adafruit.com/product/1085 (CURRENTLY BEING USED)
       * Example code: https://www.rototron.info/raspberry-pi-analog-water-sensor-tutorial/ 
-![Wire pressure](https://i.postimg.cc/cHQjzvcb/led.png)
+
+![Wire pressure](https://i.postimg.cc/hGMQ1rky/wire-Pressure.png)
 
    * I2C ADC 12-bit, 4 channel: https://www.adafruit.com/product/1083?&main_page=product_info&cPath=166&products_id=1083
    * SPI ADC 12-bit, 8 channel: https://ww1.microchip.com/downloads/en/DeviceDoc/21298e.pdf 
@@ -85,7 +86,8 @@ https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialtie
 ### Pump
 * Motor control: https://www.maxongroup.com/medias/sys_master/root/8834313125918/380200-Operating-Instruction-En.pdf
   * wiring on page 20
-![Wire pump](https://i.postimg.cc/5y4PknyX/wireFlow.png)
+
+![Wire pump ](https://i.postimg.cc/MH1QVSqR/wirePump.png)
 ![Wire pump info](https://i.postimg.cc/T3ztXRhM/diode-Fuse.png)
 
 * Motor: https://www.maxongroup.us/maxon/view/service_search?query=403639
