@@ -51,27 +51,25 @@
    * Valve4(ethanol) – 12 
 
 ## Sensors Overview 
-### Depth pressure sensor
-https://www.digikey.com/products/en?keywords=mlh03kpsb01a
+### [Depth pressure sensor ](https://www.digikey.com/products/en?keywords=mlh03kpsb01a)
 
-### Differential pressure sensor 
-https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/D5154-000005-015PD/223-1513-ND/5277303
+### [Differential pressure sensor](https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/D5154-000005-015PD/223-1513-ND/5277303) 
 
 * Analog to Digital Converter is needed to talk to both pressure sensors from pi
-   * I2C ADC 16-bit, 4 channel: https://www.adafruit.com/product/1085 (CURRENTLY BEING USED)
-      * Example code: https://www.rototron.info/raspberry-pi-analog-water-sensor-tutorial/ 
+   * [I2C ADC 16-bit, 4 channel](https://www.adafruit.com/product/1085) (CURRENTLY BEING USED)
+      * [Example code](https://www.rototron.info/raspberry-pi-analog-water-sensor-tutorial/)
 
 ![Wire pressure](https://i.postimg.cc/hGMQ1rky/wire-Pressure.png)
 
-   * I2C ADC 12-bit, 4 channel: https://www.adafruit.com/product/1083?&main_page=product_info&cPath=166&products_id=1083
-   * SPI ADC 12-bit, 8 channel: https://ww1.microchip.com/downloads/en/DeviceDoc/21298e.pdf 
+   * [I2C ADC 12-bit, 4 channel](https://www.adafruit.com/product/1083?&main_page=product_info&cPath=166&products_id=1083)
+   * [SPI ADC 12-bit, 8 channel](https://ww1.microchip.com/downloads/en/DeviceDoc/21298e.pdf)
 
       * Enable i2c and SPI:  
       * `sudo raspi-config`
       * go to **5 Interfacing Options** then choose I2C and then SPI and choose **yes** on each 
 
 ### Flow meter
-* https://www.digikey.com/product-detail/en/seeed-technology-co-ltd/314150001/1597-1615-ND/5488169 - SeeedStudio Hall Effect Water Flow Sensor G1/8"
+* [SeeedStudio Hall Effect Water Flow Sensor G1/8"](https://www.digikey.com/product-detail/en/seeed-technology-co-ltd/314150001/1597-1615-ND/5488169)
 * pulse train 
 * with no filter: 
      * After testing, equation for constant (pulses to liters logic): 
@@ -85,22 +83,26 @@ https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialtie
 ![Wire Flow](https://i.postimg.cc/5y4PknyX/wireFlow.png)
 
 ### Pump
-* Motor control: https://www.maxongroup.com/medias/sys_master/root/8834313125918/380200-Operating-Instruction-En.pdf
+* [Motor controller](https://www.maxongroup.com/medias/sys_master/root/8834313125918/380200-Operating-Instruction-En.pdf)
   * wiring on page 20
 
 ![Wire pump ](https://i.postimg.cc/MH1QVSqR/wirePump.png)
 ![Wire pump info](https://i.postimg.cc/T3ztXRhM/diode-Fuse.png)
 
-* Motor: https://www.maxongroup.us/maxon/view/service_search?query=403639
+* [Motor](https://www.maxongroup.us/maxon/view/service_search?query=403639)
    * with no filter: 
       * current draw: .8-.9A
       * 10V ~ 130RPM
       * 18V ~ 330RPM
       * 24V ~ 500RPM
          * see excel sheet for more in depth testing results 
+## Voltage converters 
+* [18Vin-5Vout](https://www.digikey.com/product-detail/en/abb-power-electronics-inc/SHHD003A0A41Z/555-1311-ND/3878315?utm_adgroup=Converters&utm_source=google&utm_medium=cpc&utm_campaign=Dynamic%20Search_RLSA_Cart&utm_term=&utm_content=Converters&gclid=Cj0KCQjwvvj5BRDkARIsAGD9vlLuBIX4qt5srKW8FxoNZVC-eGFMQzm159wBXTn0hQ9He8BmKXIUZ_QaAmdYEALw_wcB)
+
+![5V converter](https://i.postimg.cc/VsBNJbZG/5-Vconverter.png)
 
 ### Clock
-* (https://www.adafruit.com/product/255?gclid=EAIaIQobChMI_6iz35zl5QIV2SCtBh0m0w9lEAQYASABEgLA2vD_BwE) - Adafruit ChronoDot Ultra-precise Real Time Clock v2.1
+* [Adafruit Clock](https://www.adafruit.com/product/255?gclid=EAIaIQobChMI_6iz35zl5QIV2SCtBh0m0w9lEAQYASABEgLA2vD_BwE)
 
 **How to set up**
 
