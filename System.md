@@ -1,8 +1,29 @@
 ## System overview 
 * Prime 
+   * run:
+      primeValve #valve(1,2,3)
+      primeAll
+      checkValve #valve(1,2,3,or 4)
+      checkMotor #motorType(water or ethanol)
+      systemCheck (check all valves and motors at once) 
+   * process:
+      1) flip valve open (make sure all other valves are closed) 
+      2) turn motor on 
+      3) check there's flow (visually & flow sensor)       
 
 * Sample
-   * Process: 
+   * run: 
+      runedna
+   * process: 
+      1) start checking depth 
+      2) depth reached, flip valve 1 open 
+      3) turn sample motor on 
+      4) monitor flow, once flow is reached or max time is surpassed, turn motor off 
+      5) flip valve closed 
+      6) flip ethanol valve open 
+      7) turn ethanol motor on 
+      8) monitor flow, once flow is reached or max time is surpassed, turn motor off
+      9) repeat 1-8 for next depth 
 
 * See LED chart in attachments 
 
