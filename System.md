@@ -82,6 +82,9 @@
              * constant = 0.0001323 ~34 sec to pump 500mL current draw with pi: .58A
 ![Wire Flow](https://i.postimg.cc/5y4PknyX/wireFlow.png)
 
+## LED
+![Wire LED](https://i.postimg.cc/htRSZcGY/wireled.png)
+
 ### Pump
 * [Motor controller](https://www.maxongroup.com/medias/sys_master/root/8834313125918/380200-Operating-Instruction-En.pdf)
   * wiring on page 20
