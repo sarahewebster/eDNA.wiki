@@ -35,7 +35,7 @@
 
 ## I2C Addresses and GPIO’s
 * I2C addresses: 
-   * ACD – 0x49
+   * ACD – 0x48
    * Battery – 0x0b
 * GPIO Pins: 
    * Water motor – 21 
@@ -57,7 +57,6 @@ https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialtie
 * Analog to Digital Converter is needed to talk to both pressure sensors from pi
    * I2C ADC 16-bit, 4 channel: https://www.adafruit.com/product/1085 (CURRENTLY BEING USED)
       * Example code: https://www.rototron.info/raspberry-pi-analog-water-sensor-tutorial/ 
-      * Addr 0x49 by connecting Vin to Addr
       * See wiring diagram in attachment in code 
 
    * I2C ADC 12-bit, 4 channel: https://www.adafruit.com/product/1083?&main_page=product_info&cPath=166&products_id=1083
