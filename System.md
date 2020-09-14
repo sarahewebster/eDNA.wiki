@@ -40,15 +40,27 @@
 * I2C addresses: 
    * ACD – 0x48
    * Battery – 0x0b
-* GPIO Pins: 
-   * Water motor – 21 
-   * Ethanol motor – 26 
-   * LED – 16 
+* GPIO Pins (16 total): 
+   * Sea water motor (Top) – 12 
+   * Ethanol motor (Bottom) – 13 
+   * LED – 21 
    * Flow sensor – 20 
-   * Valve1 – 6 
-   * Valve2 – 5 
-   * Valve3 – 16 
-   * Valve4(ethanol) – 12 
+
+   * Enable valves 1 - 27
+   * Valve1 –  24
+   * Valve1 GND - 25
+
+   * Enable valve 2 - 23
+   * Valve2 – 18
+   * Valve2 GND - 22
+
+   * Enable valves 3 - 17
+   * Valve3 – 16
+   * Valve3 GND - 13
+
+   * Enable Valve4 - 6
+   * Valve4(ethanol) – 5
+   * Valve4 GND - 4
 
 ## Sensors Overview 
 ### [Depth pressure sensor ](https://www.digikey.com/products/en?keywords=mlh03kpsb01a)
