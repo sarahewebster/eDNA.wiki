@@ -46,6 +46,7 @@
    * LED – 21 
    * Flow sensor – 20 
 
+   BOARD ONE 
    * Enable valves 1 (PWMA)- 27
    * Valve1 open ()–  24 
    * Valve1 close ()- 25
@@ -54,6 +55,7 @@
    * Valve2 open () – 18
    * Valve2 close () - 22
 
+   BOARD 2
    * Enable valves 3 (PWMA) - 17
    * Valve3 open () – 16
    * Valve3 close () - 19
