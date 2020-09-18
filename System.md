@@ -56,7 +56,7 @@
 
    * Enable valves 3 - 17
    * Valve3 – 16
-   * Valve3 GND - 13
+   * Valve3 GND - 19
 
    * Enable Valve4 - 6
    * Valve4(ethanol) – 5
