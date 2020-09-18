@@ -46,21 +46,21 @@
    * LED – 21 
    * Flow sensor – 20 
 
-   * Enable valves 1 - 27
-   * Valve1 –  24
-   * Valve1 GND - 25
+   * Enable valves 1 (PWMA)- 27
+   * Valve1 open ()–  24 
+   * Valve1 close ()- 25
 
-   * Enable valve 2 - 23
-   * Valve2 – 18
-   * Valve2 GND - 22
+   * Enable valve 2 (PWMB) - 23
+   * Valve2 open () – 18
+   * Valve2 close () - 22
 
-   * Enable valves 3 - 17
-   * Valve3 – 16
-   * Valve3 GND - 19
+   * Enable valves 3 (PWMA) - 17
+   * Valve3 open () – 16
+   * Valve3 close () - 19
 
-   * Enable Valve4 - 6
-   * Valve4(ethanol) – 5
-   * Valve4 GND - 4
+   * Enable Valve4 (PWMB)- 6
+   * Valve4(ethanol) open () – 5
+   * Valve4 close () - 4
 
 ## Sensors Overview 
 ### [Depth pressure sensor ](https://www.digikey.com/products/en?keywords=mlh03kpsb01a)
