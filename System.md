@@ -68,6 +68,8 @@
 ### [Depth pressure sensor ](https://www.digikey.com/products/en?keywords=mlh03kpsb01a)
 
 ### [Differential pressure sensor](https://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/D5154-000005-015PD/223-1513-ND/5277303) 
+A0 - Depth 
+A1 - differential 
 
 * Analog to Digital Converter is needed to talk to both pressure sensors from pi
    * [I2C ADC 16-bit, 4 channel](https://www.adafruit.com/product/1085) (CURRENTLY BEING USED)
