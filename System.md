@@ -5,8 +5,9 @@
  
 ## System overview 
 * Raspberry pi info: 
-   username: pi
-   password: apluw
+   * username: pi
+   * password: apluw
+
 ![System overview](https://i.postimg.cc/XYkrnLYj/edna-Overview.png)
 
 * Prime 
