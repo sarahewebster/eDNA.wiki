@@ -119,7 +119,7 @@ A1 - differential
       * 24V ~ 500RPM
          * see excel sheet for more in depth testing results
    * 12V motor 
-      * current draw: .27A - no load , .7A - load 
+      * current draw: ~.27A - no load , .~6-.7A - load 
       * 12V ~ 305RPM
 ## Voltage converters 
 * [18Vin-5Vout](https://www.digikey.com/product-detail/en/abb-power-electronics-inc/SHHD003A0A41Z/555-1311-ND/3878315?utm_adgroup=Converters&utm_source=google&utm_medium=cpc&utm_campaign=Dynamic%20Search_RLSA_Cart&utm_term=&utm_content=Converters&gclid=Cj0KCQjwvvj5BRDkARIsAGD9vlLuBIX4qt5srKW8FxoNZVC-eGFMQzm159wBXTn0hQ9He8BmKXIUZ_QaAmdYEALw_wcB)
