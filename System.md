@@ -110,13 +110,17 @@ A1 - differential
 ![Wire pump ](https://i.postimg.cc/MH1QVSqR/wirePump.png)
 ![Wire pump info](https://i.postimg.cc/T3ztXRhM/diode-Fuse.png)
 
-* [Motor](https://www.maxongroup.us/maxon/view/service_search?query=403639)
+* [Motor](https://www.maxongroup.us/maxon/view/service_search?query=403639)]
+   * original motor @ 18V 
    * with no filter: 
       * current draw: .8-.9A
       * 10V ~ 130RPM
       * 18V ~ 330RPM
       * 24V ~ 500RPM
-         * see excel sheet for more in depth testing results 
+         * see excel sheet for more in depth testing results
+   * 12V motor 
+      * current draw: .27A - no load 
+      * 12V ~ 305RPM
 ## Voltage converters 
 * [18Vin-5Vout](https://www.digikey.com/product-detail/en/abb-power-electronics-inc/SHHD003A0A41Z/555-1311-ND/3878315?utm_adgroup=Converters&utm_source=google&utm_medium=cpc&utm_campaign=Dynamic%20Search_RLSA_Cart&utm_term=&utm_content=Converters&gclid=Cj0KCQjwvvj5BRDkARIsAGD9vlLuBIX4qt5srKW8FxoNZVC-eGFMQzm159wBXTn0hQ9He8BmKXIUZ_QaAmdYEALw_wcB)
 
