@@ -260,7 +260,8 @@ init_rtc_device()
 * Depth pressure - https://www.digikey.com/en/products/detail/honeywell-sensing-and-productivity-solutions/MLH03KPSB01A/1248872?s=N4IgTCBcDaILYBsAWAGAzAawA4GcBGKAjAIYgC6AvkA
 * Flow sensor - https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/314150001/5488169
 * Raspberry Pi - https://www.adafruit.com/product/4292
-
+* 18-75V to 12V out converter - https://www.digikey.com/en/products/detail/abb-power-electronics-inc/KHHD002A5B41Z/4477537
+* 18-75V to 5V out converter - https://www.digikey.com/en/products/detail/abb-power-electronics-inc/SHHD003A0A41Z/3878315?s=N4IgTCBcDaIMoAkEBEAMqDMBBVWAsAjAFogC6AvkA
 -----------
 ## Phase 2 wants/needs
 * Standalone ethanol filling 
