@@ -51,21 +51,21 @@
 
    BOARD ONE 
    * Enable valves 1 (PWMA)- 27
-   * Valve1 open ()–  24 
-   * Valve1 close ()- 25
+   * Valve1 open (V)–  24 
+   * Valve1 close (GND)- 25
 
    * Enable valve 2 (PWMB) - 23
-   * Valve2 open () – 18
-   * Valve2 close () - 22
+   * Valve2 open (V) – 18
+   * Valve2 close (GND) - 22
 
    BOARD 2
    * Enable valves 3 (PWMA) - 17
-   * Valve3 open () – 16
-   * Valve3 close () - 19
+   * Valve3 open (V) – 16
+   * Valve3 close (GND) - 19
 
    * Enable Valve4 (PWMB)- 6
-   * Valve4(ethanol) open () – 5
-   * Valve4 close () - 4
+   * Valve4(ethanol) open (V) – 5
+   * Valve4 close (GND) - 4
 
 ## Sensors Overview 
 ### [Depth pressure sensor ](https://www.digikey.com/products/en?keywords=mlh03kpsb01a)
