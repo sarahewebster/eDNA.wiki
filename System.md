@@ -223,7 +223,7 @@ init_rtc_device()
       sudo update-rc.d hwclock.sh enable
 
 --------------------------------------------------
-Directory guide 
+## Directory guide 
 * Run sampling app and priming app:
    * /home/pi/eDNA
       * ./runeDNA
@@ -237,7 +237,7 @@ Directory guide
           * testAll (flow, motor and valves) 
           * valve 
 
-Necessary packages and libraries: 
+## Necessary packages and libraries: 
 * > sudo apt-get install build-essential python-pip python-dev python-smbus git
 * > git clone https://github.com/adafruit/Adafruit_Python_GPIO.git
    * > cd Adafruit_Python_GPIO
@@ -246,7 +246,7 @@ Necessary packages and libraries:
    * > cd Adafruit_Python_ADS1x15
    * > sudo python setup.py install
 
-* Quick lookup Links: 
+## Quick lookup Links: 
 * ADS1115 - https://learn.adafruit.com/raspberry-pi-analog-to-digital-converters/ads1015-slash-ads1115
 * Clock - https://www.adafruit.com/product/4282
    * Adding to raspberry pi - https://learn.adafruit.com/adding-a-real-time-clock-to-raspberry-pi
@@ -260,7 +260,7 @@ Necessary packages and libraries:
 * Depth pressure - https://www.digikey.com/en/products/detail/honeywell-sensing-and-productivity-solutions/MLH03KPSB01A/1248872?s=N4IgTCBcDaILYBsAWAGAzAawA4GcBGKAjAIYgC6AvkA
 * Flow sensor - https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/314150001/5488169
 * Raspberry Pi - https://www.adafruit.com/product/4292
-* 
+
 -----------
 ## Phase 2 wants/needs
 * Standalone ethanol filling 
