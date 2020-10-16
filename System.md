@@ -10,6 +10,7 @@
 
 ![System overview](https://i.postimg.cc/XYkrnLYj/edna-Overview.png)
 
+[Wiring Diagram ](https://ibb.co/k64XvLV)
 * Prime 
    * run:
       * primeValve #valve(1,2,3)
