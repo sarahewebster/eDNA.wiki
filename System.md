@@ -51,21 +51,21 @@
 
    BOARD ONE 
    * Enable valves 1 (PWMA)- 27
-   * Valve1 open ()–  24 
-   * Valve1 close ()- 25
+   * Valve1 open (V)–  24 
+   * Valve1 close (GND)- 25
 
    * Enable valve 2 (PWMB) - 23
-   * Valve2 open () – 18
-   * Valve2 close () - 22
+   * Valve2 open (V) – 18
+   * Valve2 close (GND) - 22
 
    BOARD 2
    * Enable valves 3 (PWMA) - 17
-   * Valve3 open () – 16
-   * Valve3 close () - 19
+   * Valve3 open (V) – 16
+   * Valve3 close (GND) - 19
 
    * Enable Valve4 (PWMB)- 6
-   * Valve4(ethanol) open () – 5
-   * Valve4 close () - 4
+   * Valve4(ethanol) open (V) – 5
+   * Valve4 close (GND) - 4
 
 ## Sensors Overview 
 ### [Depth pressure sensor ](https://www.digikey.com/products/en?keywords=mlh03kpsb01a)
@@ -222,6 +222,46 @@ init_rtc_device()
 * Enable the hwclock.sh script:
       sudo update-rc.d hwclock.sh enable
 
+--------------------------------------------------
+## Directory guide 
+* Run sampling app and priming app:
+   * /home/pi/eDNA
+      * ./runeDNA
+      * ./runPrime
+* Run test apps:
+   * /home/pi/eDNA/testApps
+      * folders: 
+          * battery
+          * LED 
+          * motor 
+          * testAll (flow, motor and valves) 
+          * valve 
+
+## Necessary packages and libraries: 
+* > sudo apt-get install build-essential python-pip python-dev python-smbus git
+* > git clone https://github.com/adafruit/Adafruit_Python_GPIO.git
+   * > cd Adafruit_Python_GPIO
+   * > sudo python setup.py install
+* > git clone https://github.com/adafruit/Adafruit_Python_ADS1x15.git
+   * > cd Adafruit_Python_ADS1x15
+   * > sudo python setup.py install
+
+## Quick lookup Links: 
+* ADS1115 - https://learn.adafruit.com/raspberry-pi-analog-to-digital-converters/ads1015-slash-ads1115
+* Clock - https://www.adafruit.com/product/4282
+   * Adding to raspberry pi - https://learn.adafruit.com/adding-a-real-time-clock-to-raspberry-pi
+* H-Bridge driver board - https://www.adafruit.com/product/2448
+* Voltage converter boards - https://www.mouser.com/ProductDetail/SparkFun/BOB-12009?qs=WyAARYrbSnb%252BGYLWggQnjQ%3D%3D&gclid=CjwKCAjwiaX8BRBZEiwAQQxGx-IuvQsThTm9zsthY6QvcTS2nBN7PHSxhhA_fAecUBfS-xKcvG_wKBoC_84QAvD_BwE
+* 12V motor - 
+* 24V motor - https://www.maxongroup.us/maxon/view/service_search?query=403639
+* Motor Controller - https://www.maxongroup.com/medias/sys_master/root/8834313125918/380200-Operating-Instruction-En.pdf
+* Valves - https://www.electricsolenoidvalves.com/1-2-4-5-9-volt-dc-latching-electric-solenoid-valve/
+* Diff pressure - https://www.digikey.com/en/products/detail/te-connectivity-measurement-specialties/D5154-000005-015PD/5277303
+* Depth pressure - https://www.digikey.com/en/products/detail/honeywell-sensing-and-productivity-solutions/MLH03KPSB01A/1248872?s=N4IgTCBcDaILYBsAWAGAzAawA4GcBGKAjAIYgC6AvkA
+* Flow sensor - https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/314150001/5488169
+* Raspberry Pi - https://www.adafruit.com/product/4292
+* 18-75V to 12V out converter - https://www.digikey.com/en/products/detail/abb-power-electronics-inc/KHHD002A5B41Z/4477537
+* 18-75V to 5V out converter - https://www.digikey.com/en/products/detail/abb-power-electronics-inc/SHHD003A0A41Z/3878315?s=N4IgTCBcDaIMoAkEBEAMqDMBBVWAsAjAFogC6AvkA
 -----------
 ## Phase 2 wants/needs
 * Standalone ethanol filling 
