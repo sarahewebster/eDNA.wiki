@@ -32,7 +32,7 @@ The configuration file uses a format similar to a Microsoft Windows INI file. A 
     Depth=50
 ```
 
-There are four required sections; Deployment, Sample.1, Sample.2, and Sample.3. The section names are case sensitive but the keys within each section are not, i.e, DepthErr, deptherr, and DEPTHerr are all the same key.
+There are four required sections; Deployment, Sample.1, Sample.2, and Sample.3. The section names are case sensitive but the keys within each section are not, i.e, DepthErr, deptherr, and DEPTHerr are all the same key. Note that the samples will be collected in depth order not sample order. For example, if *Sample.2* above had a *Depth* value of 60, it would be collected after *Sample.3*.
 
 It is also possible to override the system configuration parameters in the deployment configuration file. The details of the system configuration will be covered in a separate document.
 
