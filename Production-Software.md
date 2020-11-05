@@ -7,6 +7,7 @@ Documentation for the production software.
         * [Input and Output](eDNA-Input-and-Output)
         * [Example Data](files/edna-example.tar.gz), this was generated with a simulator but it does illustrate the data format.
 * Con-ops
+    * [Wifi Access](eDNA-Wifi)
     * CLI deployment interface
     * Web-browser deployment interface
 * [System Test Software](System-Test-Software)
