@@ -30,6 +30,19 @@ The configuration file uses a format similar to a Microsoft Windows INI file. A 
 
     [Sample.3]
     Depth=50
+
+    # The sections below are in the system configuration, uncomment
+    # and adjust if you wish to override the settings
+
+    # Data collection settings. Fluid is pumped until either the
+    # desired amount (in liters) is collected or the time (seconds)
+    # expires.
+    #[Collect.Sample]
+    #Amount=0.2
+    #Time=30
+    #[Collect.Ethanol]
+    #Amount=0.01
+    #Time=20
 ```
 
 There are four required sections; Deployment, Sample.1, Sample.2, and Sample.3, each sample will be associated with a color-coded filter. The section names are case sensitive but the keys within each section are not, i.e, DepthErr, deptherr, and DEPTHerr are all the same key. Note that the samples will be collected in depth order not sample order. For example, if *Sample.2* above had a *Depth* value of 60, it would be collected after *Sample.3*.
