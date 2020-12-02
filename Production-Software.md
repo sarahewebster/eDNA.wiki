@@ -9,5 +9,5 @@ Documentation for the production software.
 * Con-ops
     * [Wifi Access](eDNA-Wifi)
     * CLI deployment interface
-    * Web-browser deployment interface
+    * [Web-browser deployment interface](Browser-Interface)
 * [System Test Software](System-Test-Software)
