@@ -15,7 +15,7 @@ Select the check-box if you want to change the sample collection parameters.
 
 ## Start Deployment
 
-One the parameters have been entered, click the "Start Deployment" button. When the *Deployment status* value changes to *active*, you can disconnect and deploy the sampler.
+After the parameters have been entered, click the "Start Deployment" button. When the *Deployment status* value changes to *active*, you can disconnect and deploy the sampler.
 
 [[images/15-start.png|alt=starting]]
 
