@@ -21,8 +21,8 @@ One the parameters have been entered, click the "Start Deployment" button. When 
 
 ## Recovery
 
-When the deployment is complete and the sampler recovered, reconnect to the web app to download the data-set Clicking the "X" will delete the data-set The data-set format is described on a [separate page](eDNA-Input-and-Output#data-archive).
+When the deployment is complete and the sampler recovered, reconnect to the web app to download the data-set archive file. If, for some reason, the deployment is still active after recovery, click the "Abort Deployment" button to stop it.
+
+The archive format is described on a [separate Wiki page](eDNA-Input-and-Output#data-archive). Note that while all available data-sets are listed, the sample count is only displayed for the most recent 10. Clicking the "X" will delete the corresponding file.
 
 [[images/20-complete.png|alt=complete]]
-
-If, for some reason, the deployment is still active after recovery, click the "Abort Deployment" button to stop it.
