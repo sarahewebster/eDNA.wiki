@@ -13,7 +13,7 @@ The configuration file uses a format similar to a Microsoft Windows INI file. A 
     SeekErr = 2
     # Allowed depth error in decibars when sampling, if
     # the sampler moves more than +/- DepthErr during
-    # a sample, the sample will be aborted.
+    # a sample, a flag will be set in the output data.
     DepthErr = 2
     # Pressure sampling rate when seeking
     PrRate = 4
@@ -116,7 +116,7 @@ The data object contains the following properties.
 These records are generated after a water sample has been successfully collected and the ethanol has been added, *N* is the sample index; 1-3.
 
 ``` json
-{"t": "2020-10-14T18:10:20.306+00:00", "event": "result.1", "data": {"elapsed": 33.005, "vwater": 0.102, "vethanol": 0.01, "overpressure": true}}
+{"t": "2020-10-14T18:10:20.306+00:00", "event": "result.1", "data": {"elapsed": 33.005, "vwater": 0.102, "vethanol": 0.01, "overpressure": true, deptherror: false}}
 ```
 
 The data object contains the following properties.
@@ -125,6 +125,7 @@ The data object contains the following properties.
 * **vwater**: total volume of water pumped for this sample
 * **vethanol**: total volume of ethanol pumped for this sample
 * **overpressure**: boolean value; `true` if the pressure across the filter exceeded its maximum at any time during the sample.
+* **deptherror**: boolean value; `true` if the depth range window was exceeded during the sample.
 
 #### depth
 
