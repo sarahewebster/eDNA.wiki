@@ -58,7 +58,7 @@ A deployment produces a directory (folder) containing three files:
 2. The deployment log file; *edna_YYYYmmddTHHMMSS.log*
 3. The deployment data file; *edna_YYYYmmddTHHMMSS.ndjson*
 
-The timestamp incorporated into the log and data files is the deployment start time.
+The timestamp incorporated into the log and data files is the deployment start time (UTC) and serves as the deployment ID.
 
 ### Configuration File
 
