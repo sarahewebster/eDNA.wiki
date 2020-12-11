@@ -1,7 +1,4 @@
-## To do
-* test entire system from priming to sampling end to end with filters
-* test with 12V motor
-* test both pressure sensors more  
+ 
  
 ## System overview 
 * Raspberry pi info: 
