@@ -1,6 +1,8 @@
 
 The sampler is configured using a single-page web application. To access, first join the sampler's Wifi network (SSID: eDNAnet, Password: biosampler) then open the URL http://192.168.10.1:8080
 
+See Wifi Access for more details.
+
 [[images/01-fullpage.png|alt=overview]]
 
 ## Set Parameters
