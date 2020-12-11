@@ -1,4 +1,4 @@
-**Sections**
+# Sections
 
 * [System Overview](https://github.com/sarahewebster/eDNA/wiki/System-Details#system-overview)
 * [Sensors Overview](https://github.com/sarahewebster/eDNA/wiki/System-Details#sensors-overview)
@@ -7,7 +7,7 @@
 * [Directory Guide](https://github.com/sarahewebster/eDNA/wiki/System-Details#directory-guide)
 * [Necessary Packages and Libraries](https://github.com/sarahewebster/eDNA/wiki/System-Details#necessary-packages-and-libraries)
 * [Quick Lookup Links](https://github.com/sarahewebster/eDNA/wiki/System-Details#quick-lookup-links)
-* [Phase 2 Wants/Needs](https://github.com/sarahewebster/eDNA/wiki/System-Details#phase-2-wants-needs)
+* [Phase 2 Wants/Needs](https://github.com/sarahewebster/eDNA/wiki/System-Details#phase-2-wantsneeds)
  
 ## System overview 
 * Raspberry pi info: 
