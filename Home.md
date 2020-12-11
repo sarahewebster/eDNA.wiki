@@ -8,4 +8,3 @@ Start/end dates: 1 July 2018 - 30 Sept 2019
 * Power: Battery Powered
 
 **PAGES**
-//* [Discussion/Questions page](https://github.com/sarahewebster/eDNA/wiki/Discussion-and-Questions)
