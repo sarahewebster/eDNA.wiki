@@ -1,4 +1,13 @@
- * https://github.com/sarahewebster/eDNA/wiki/System-Details#system-overview
+**Sections**
+
+* [System Overview](https://github.com/sarahewebster/eDNA/wiki/System-Details#system-overview)
+* [Sensors Overview](https://github.com/sarahewebster/eDNA/wiki/System-Details#sensors-overview)
+* [LED](https://github.com/sarahewebster/eDNA/wiki/System-Details#LED)
+* [Voltage Converters](https://github.com/sarahewebster/eDNA/wiki/System-Details#coltage-converters)
+* [Directory Guide](https://github.com/sarahewebster/eDNA/wiki/System-Details#directory-guide)
+* [Necessary Packages and Libraries](https://github.com/sarahewebster/eDNA/wiki/System-Details#necessary-packages-and-libraries)
+* [Quick Lookup Links](https://github.com/sarahewebster/eDNA/wiki/System-Details#quick-lookup-links)
+* [Phase 2 Wants/Needs](https://github.com/sarahewebster/eDNA/wiki/System-Details#Phase-2-wants-needs)
  
 ## System overview 
 * Raspberry pi info: 
