@@ -1,4 +1,4 @@
-# Sections
+## Sections
 
 * [System Overview](https://github.com/sarahewebster/eDNA/wiki/System-Details#system-overview)
 * [Sensors Overview](https://github.com/sarahewebster/eDNA/wiki/System-Details#sensors-overview)
