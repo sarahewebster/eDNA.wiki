@@ -12,7 +12,7 @@
 ## System overview 
 * Raspberry pi info: 
    * username: pi
-   * password: apluw
+   * password: contact APL-UW for password
 
 ![System overview](https://i.postimg.cc/XYkrnLYj/edna-Overview.png)
 
