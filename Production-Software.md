@@ -11,3 +11,6 @@ Documentation for the production software.
     * CLI deployment interface
     * [Web-browser deployment interface](Browser-Interface)
 * [System Test Software](System-Test-Software)
+* Sample data: these archives contain the output from the sampler along with the CSV files created from the JSON output.
+    * [edna_20210120T021753.zip](files/edna_20210120T021753.zip)
+    * [edna_20210120T023533.zip](files/edna_20210120T023533.zip)
