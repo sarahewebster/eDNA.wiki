@@ -92,7 +92,7 @@ The data file uses the [Newline Delimited JSON](http://ndjson.org) format contai
 
 The *timestamp* property is a string in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format with millisecond precision. The *event* property is a string that distinguishes between the record types.
 
-The software repository contains a [Bash script](https://github.com/sarahewebster/eDNA/blob/mfk/fixes/pyedna/scripts/ednacsv.sh) that can be used to create a set of CSV files from the deployment data file.
+The software repository contains a [Bash script](https://github.com/sarahewebster/eDNA/blob/master/pyedna/scripts/ednacsv.sh) that can be used to create a set of CSV files from the deployment data file, see the [script documentation](Data-Unpacking) for more information.
 
 #### sample.N
 
