@@ -1,11 +1,17 @@
+This page is kept here for reference but the script described below is deprecated. There is a new cross-platform program available for exporting the deployment data to CSV files. Visit the link below for details.
+
+https://bitbucket.org/uwaploe/ednacsv/src/master/
+
+
+## Deprecated export script
 
 The software repository contains a shell script which can used used to unpack the ndJSON data file into a set of CSV files. The script requires the Bash shell and the [jq](https://stedolan.github.io/jq/) program.
 
-## Usage
+### Usage
 
 The script takes a single command line argument, either a sampler data archive or ndJSON data file. If given an archive, it will unpack the archive and then create the CSV files in the archive directory. If given an ndJSON file, it will create the CSV files in the current directory.
 
-### Archive Example
+#### Archive Example
 
 ``` shellsession
 $ ednacsv.sh edna_20210120T023533.tar.gz
@@ -22,7 +28,7 @@ Creating battery_20210120T023533.csv ... done
 Creating depth_20210120T023533.csv ... done
 ```
 
-### ndJSON example
+#### ndJSON example
 
 ``` shellsession
 $ ednacsv.sh edna_20210120T023533.ndjson
