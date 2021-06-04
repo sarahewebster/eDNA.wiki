@@ -20,6 +20,9 @@ The configuration file uses a format similar to a Microsoft Windows INI file. A 
     # Maximum time, in seconds, to seek to any sample depth
     # A value of 0 means "wait forever".
     SeekTime = 1800
+    # If set to true/yes/on, samples will be collected on
+    # the down-cast (shallowest sample first)
+    Downcast = false
 
     [Sample.1]
     # Sample depth in decibars. Sampling will start when the
@@ -46,7 +49,7 @@ The configuration file uses a format similar to a Microsoft Windows INI file. A 
     #Time=20
 ```
 
-There are four required sections; Deployment, Sample.1, Sample.2, and Sample.3, each sample will be associated with a color-coded filter. The section names are case sensitive but the keys within each section are not, i.e., DepthErr, deptherr, and DEPTHerr are all the same key. Note that the samples will be collected in depth order not sample order. For example, if *Sample.2* above had a *Depth* value of 60, it would be collected after *Sample.3*.
+There are four required sections; Deployment, Sample.1, Sample.2, and Sample.3, each sample will be associated with a color-coded filter. The section names are case sensitive but the keys within each section are not, i.e., DepthErr, deptherr, and DEPTHerr are all the same key. Note that the samples will be collected in depth order not sample order.
 
 It is also possible to override the system configuration parameters in the deployment configuration file. The details of the system configuration will be covered in a separate document.
 
