@@ -24,6 +24,13 @@ The configuration file uses a format similar to a Microsoft Windows INI file. A 
     # the down-cast (shallowest sample first)
     Downcast = false
 
+    # Metadata section is optional, the key/value pairs are
+    # passed unchanged to the metadata record in the output
+    # file.
+    [Metadata]
+    Cruise = 2021-06
+    Cast = 001
+
     [Sample.1]
     # Sample depth in decibars. Sampling will start when the
     # instrument reaches Depth +/- DepthErr
@@ -89,7 +96,7 @@ The data file uses the [Newline Delimited JSON](http://ndjson.org) format contai
 {
     "t": <timestamp>,
     "event": <type of record>,
-    "data": <data object>
+    "data": <data object or list>
 }
 ```
 
@@ -153,3 +160,11 @@ The data object contains the following properties.
 * **v**: battery voltage in volts
 * **a**: battery current draw in amps, negative value for discharge
 * **soc**: state of charge as a percentage
+
+#### metadata
+
+These records contain the contents of the Metadata section from the configuration file. There will typically only be one metadata record at the start of the file. The *data* property is a list of strings; *key1*, *value1*, *key2*, *value2*, etc.
+
+``` json
+{"t": "2020-10-14T18:10:18.322+00:00", "event": "metadata", "data": ["Cruise", "2021-06", "Cast", "001"] }
+```
